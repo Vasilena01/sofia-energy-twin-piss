@@ -1,0 +1,26 @@
+period,use_type,spec_consumption_kwh_m2y,u_wall,u_roof,u_window,notes
+pre-1960,residential,230,1.4,1.6,3.0,Old masonry; low insulation
+1960-1990,residential,200,1.2,1.5,3.0,Panel blocks typical in Sofia
+1990-2010,residential,140,0.7,0.6,2.0,Transition period; mixed quality
+post-2010,residential,90,0.4,0.3,1.4,Modern code (REH Nearly Zero)
+pre-1960,school,250,1.3,1.5,3.0,Masonry institutional
+1960-1990,school,220,1.2,1.4,3.0,Panel / slab schools
+1990-2010,school,160,0.7,0.6,2.0,Mixed
+post-2010,school,100,0.4,0.3,1.4,Modern
+pre-1960,office,210,1.3,1.4,3.0,
+1960-1990,office,190,1.1,1.3,3.0,
+1990-2010,office,150,0.7,0.6,2.0,
+post-2010,office,110,0.4,0.3,1.4,
+pre-1960,hospital,280,1.3,1.5,3.0,24/7 use; high loads
+1960-1990,hospital,250,1.2,1.4,3.0,
+1990-2010,hospital,190,0.7,0.6,2.0,
+post-2010,hospital,140,0.4,0.3,1.4,
+pre-1960,public,220,1.3,1.4,3.0,
+1960-1990,public,200,1.1,1.3,3.0,
+1990-2010,public,150,0.7,0.6,2.0,
+post-2010,public,100,0.4,0.3,1.4,
+unknown,residential,180,1.0,1.0,2.5,Fallback when year is unknown
+unknown,school,200,1.0,1.0,2.5,Fallback
+unknown,office,170,1.0,1.0,2.5,Fallback
+unknown,hospital,230,1.0,1.0,2.5,Fallback
+unknown,public,180,1.0,1.0,2.5,Fallback
